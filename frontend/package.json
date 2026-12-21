@@ -21,7 +21,7 @@
     "axios": "1.20.0",
     "framer-motion": "12.7.4",
     "lottie-react": "2.4.1",
-    "papaparse": "5.5.3",
+    "papaparse": "5.7.1",
     "read-excel-file": "5.8.5",
     "react": "19.1.0",
     "react-apexcharts": "1.7.0",
